@@ -7,19 +7,19 @@
 </p>
 
 <p align="center">
-  Li-Heng Chen<sup>1,2,*</sup>,
-  Qifeng Chen<sup>1,*,†</sup>,
-  Chengwei Wu<sup>1</sup>,
-  Yingjie Zhang<sup>1</sup>,
-  Sheng Yang<sup>1</sup>,
-  Hongbo Fu<sup>2,✉</sup>,
-  Shaoqing Ren<sup>1,3,✉</sup>
+  Li-Heng Chen<sup>2,3,*</sup>,
+  Qifeng Chen<sup>2,*,†</sup>,
+  Chengwei Wu<sup>2</sup>,
+  Yingjie Zhang<sup>2</sup>,
+  Sheng Yang<sup>2</sup>,
+  Hongbo Fu<sup>3</sup>,
+  Shaoqing Ren<sup>1,2,✉</sup>
 </p>
 
 <p align="center">
-  <sup>1</sup> NIO<br>
-  <sup>2</sup> The Hong Kong University of Science and Technology<br>
-  <sup>3</sup> University of Science and Technology of China
+  <sup>1</sup> University of Science and Technology of China<br>
+  <sup>2</sup> NIO<br>
+  <sup>3</sup> The Hong Kong University of Science and Technology
 </p>
 
 <p align="center"><sup>*</sup> Equal contribution. &nbsp; <sup>†</sup> Project lead. &nbsp; <sup>✉</sup> Corresponding authors.</p>
